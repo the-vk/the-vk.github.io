@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "codicex": "github:the-vk/codicex"
+  }
+}
