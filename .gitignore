@@ -4,5 +4,6 @@ _site
 .jekyll-metadata
 node_modules/
 dist/
+gha-creds-*.json
 vendor
 .vscode/
