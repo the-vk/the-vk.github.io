@@ -27,7 +27,7 @@ jobs:
       - name: Set up Google Cloud CLI
         if: ${{ (github.event_name == 'push' || github.event_name == 'workflow_dispatch') && github.ref == format('refs/heads/{0}', github.event.repository.default_branch) }}
         uses: google-github-actions/setup-gcloud@v3
-      - name: Replace bucket contents
+      - name: Sync bucket contents
         if: ${{ (github.event_name == 'push' || github.event_name == 'workflow_dispatch') && github.ref == format('refs/heads/{0}', github.event.repository.default_branch) }}
         env:
           GCS_BUCKET: ${{ vars.GCS_BUCKET }}
@@ -37,8 +37,5 @@ jobs:
             exit 1
           fi
           test -f ./dist/index.html
-          objects=$(gcloud storage ls "gs://$GCS_BUCKET")
-          if [[ -n "$objects" ]]; then
-            gcloud storage rm "gs://$GCS_BUCKET/**"
-          fi
-          gcloud storage rsync ./dist "gs://$GCS_BUCKET" --recursive
+          gcloud storage rsync ./dist "gs://$GCS_BUCKET" \
+            --recursive --checksums-only --delete-unmatched-destination-objects
