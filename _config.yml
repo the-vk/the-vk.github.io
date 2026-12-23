@@ -25,6 +25,7 @@ description: >- # this means to ignore newlines until "baseurl:"
   Random ramblings about software engineering, project management, and other exciting stuff
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://blog.thevk.net" # the base hostname & protocol for your site, e.g. http://example.com
+permalink: /:year/:month/:day/:title:output_ext
 repository: "the-vk/the-vk.github.io"
 comments:
   provider: "utterances"
