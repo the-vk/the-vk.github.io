@@ -1,0 +1,198 @@
+{
+  "site": {
+    "title": "thevk blog",
+    "description": "Random ramblings about software engineering, project management, and other exciting stuff",
+    "author": {
+      "name": "Andrey Maraev",
+      "bio": "Engineer. Build Software. Manage teams.",
+      "location": "California, USA",
+      "links": [
+        {
+          "label": "GitHub",
+          "icon": "fab fa-fw fa-github",
+          "url": "https://github.com/the-vk"
+        }
+      ]
+    }
+  },
+  "navigation": [
+    {
+      "title": "Posts",
+      "url": "/year-archive/"
+    },
+    {
+      "title": "Categories",
+      "url": "/categories/"
+    },
+    {
+      "title": "Tags",
+      "url": "/tags/"
+    },
+    {
+      "title": "Pages",
+      "url": "/page-archive/"
+    }
+  ],
+  "posts": [
+    {
+      "title": "Codicex - the next best way to publish your blog",
+      "url": "/blog/2026/12/14/codicex.html",
+      "source": "content/_posts/2026-12-14-codicex.md",
+      "layout": "single",
+      "date": "2026-12-14 19:00:00 -0700",
+      "year": "2026",
+      "categories": [
+        "blog"
+      ],
+      "tags": [
+        "blog",
+        "local-first",
+        "publishing"
+      ]
+    },
+    {
+      "title": "Leased Identity",
+      "url": "/blog/2026/03/29/leased-identity.html",
+      "source": "content/_posts/2026-03-29-leased-identity.md",
+      "layout": "single",
+      "date": "2026-03-29 21:30:00 -0700",
+      "year": "2026",
+      "categories": [
+        "blog"
+      ],
+      "tags": [
+        "online",
+        "web2.0",
+        "identity",
+        "p2p"
+      ]
+    },
+    {
+      "title": "How Much Do You Value Your Laptop Time?",
+      "url": "/blog/2024/07/30/how-much-do-you-value-your-laptop-time.html",
+      "source": "content/_posts/2024-07-30-how-much-do-you-value-your-laptop-time.markdown",
+      "layout": "single",
+      "date": "2024-07-30 18:30:00 -0700",
+      "year": "2024",
+      "categories": [
+        "blog"
+      ],
+      "tags": [
+        "hardware",
+        "cloud",
+        "p2p"
+      ]
+    },
+    {
+      "title": "Let there be comments",
+      "url": "/blog/2022/08/14/let-there-be-comments.html",
+      "source": "content/_posts/2022-08-14-let-there-be-comments.markdown",
+      "layout": "single",
+      "date": "2022-08-14 14:30:00 -0700",
+      "year": "2022",
+      "categories": [
+        "blog"
+      ],
+      "tags": [
+        "blogging",
+        "utterances",
+        "comment"
+      ]
+    },
+    {
+      "title": "Is GitHub Pages good for blogging?",
+      "url": "/blog/2022/07/24/is-github-pages-good-for-blogging.html",
+      "source": "content/_posts/2022-07-24-is-github-pages-good-for-blogging.markdown",
+      "layout": "single",
+      "date": "2022-07-24 09:00:00 -0700",
+      "year": "2022",
+      "categories": [
+        "blog"
+      ],
+      "tags": [
+        "blogging",
+        "github"
+      ]
+    },
+    {
+      "title": "blog init",
+      "url": "/blog/2022/07/17/blog-init.html",
+      "source": "content/_posts/2022-07-17-blog-init.markdown",
+      "layout": "single",
+      "date": "2022-07-17 14:34:46 -0700",
+      "year": "2022",
+      "categories": [
+        "blog"
+      ],
+      "tags": []
+    },
+    {
+      "title": "HOYM Copilot - Host Your Own Model Copilot",
+      "url": "/blog/2026/06/01/hoym.html",
+      "source": "content/_posts/2026-06-01-hoym.md",
+      "layout": "single",
+      "date": "2026-06-201 19:00:00 -0700",
+      "year": "2026",
+      "categories": [
+        "blog"
+      ],
+      "tags": [
+        "coding",
+        "ai",
+        "agent",
+        "copilot"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "title": "A blog about software engineering and other cool stuff",
+      "url": "/",
+      "source": "content/index.html",
+      "layout": "home",
+      "categories": [],
+      "tags": []
+    },
+    {
+      "title": "Posts by Category",
+      "url": "/categories/",
+      "source": "content/_pages/category-archive.markdown",
+      "layout": "categories",
+      "categories": [],
+      "tags": []
+    },
+    {
+      "title": "Page Archive",
+      "url": "/page-archive/",
+      "source": "content/_pages/page-archive.markdown",
+      "layout": "archive",
+      "categories": [],
+      "tags": []
+    },
+    {
+      "title": "Posts by Tag",
+      "url": "/tags/",
+      "source": "content/_pages/tag-archive.markdown",
+      "layout": "tags",
+      "categories": [],
+      "tags": []
+    },
+    {
+      "title": "Posts by Year",
+      "url": "/year-archive/",
+      "source": "content/_pages/year-archive.markdown",
+      "layout": "posts",
+      "categories": [],
+      "tags": []
+    }
+  ],
+  "templates": {
+    "default": "theme/default.liquid",
+    "home": "theme/home.liquid",
+    "single": "theme/single.liquid",
+    "posts": "theme/posts.liquid",
+    "categories": "theme/categories.liquid",
+    "tags": "theme/tags.liquid",
+    "archive": "theme/archive.liquid"
+  }
+}
