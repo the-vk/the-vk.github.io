@@ -125,23 +125,6 @@
         "blog"
       ],
       "tags": []
-    },
-    {
-      "title": "HOYM Copilot - Host Your Own Model Copilot",
-      "url": "/blog/2026/06/01/hoym.html",
-      "source": "content/_posts/2026-06-01-hoym.md",
-      "layout": "single",
-      "date": "2026-06-201 19:00:00 -0700",
-      "year": "2026",
-      "categories": [
-        "blog"
-      ],
-      "tags": [
-        "coding",
-        "ai",
-        "agent",
-        "copilot"
-      ]
     }
   ],
   "pages": [
